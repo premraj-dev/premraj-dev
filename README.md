@@ -1,4 +1,4 @@
-# Premraj Umap |
+# Premraj Navanath Umap 
 
 Developer focused on scalable AI systems, MLOps pipelines, and Large Language Model infrastructure.
 Currently pursuing a B.Sc. in Artificial Intelligence & Machine Learning while building toward production-grade AI engineering expertise.
