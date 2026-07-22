@@ -1,10 +1,11 @@
-# Premraj Umap | AI/ML Infrastructure Engineer 🚀
+# Premraj Umap |
 
 Developer focused on scalable AI systems, MLOps pipelines, and Large Language Model infrastructure.
 Currently pursuing a B.Sc. in Artificial Intelligence & Machine Learning while building toward production-grade AI engineering expertise.
 
 🌍 Maharashtra, India
-☁️ Exploring Cloud • MLOps • LLM Systems • AI Infrastructure
+B.Sc. Artificial Intelligence & Machine Learning Student |
+Python | SQL | AWS | Machine Learning | Data Science
 
 ---
 
