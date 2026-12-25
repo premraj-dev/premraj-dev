@@ -1,49 +1,63 @@
- <div align="center">
+<div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Premraj Umap"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:555555&height=120&section=header" width="100%" alt="Header"/>
+  [Portfolio ↗](https://www.premrajumap.dev/)　 ·　 [LinkedIn ↗](https://www.linkedin.com/in/premraj-umap-028035375)　 ·　 [GitHub ↗](https://github.com/premraj-dev)
 
-# 𝑷𝒓𝒆𝒎𝒓𝒂𝒋 𝑼𝒎𝒂𝒑
-
-#### From algorithms to operations.
-
-`ARTIFICIAL INTELLIGENCE` · `SOFTWARE` · `AUTOMATION`
-
-<br/>
-
-[Portfolio ↗](https://www.premrajumap.dev/)　·　[LinkedIn ↗](https://www.linkedin.com/in/premraj-umap-028035375)　·　[GitHub ↗](https://github.com/premraj-dev)
-
+  <br/>
 </div>
 
----
+<img src="./assets/profile.svg" width="100%" alt="The engineer."/>
 
-## The engineer.
-<sub>01 / PROFILE</sub>
-
-I build intelligent software, integrate complex systems, and automate real-world operations.
+I build intelligent software, integrate complex systems and automate real-world operations.
 
 Currently pursuing Artificial Intelligence & Machine Learning while developing practical software solutions for industrial environments.
 
-`Pune, India` · `@premraj-dev`
+<sub>PUNE, INDIA · @PREMRAJ-DEV</sub>
 
----
+<br/>
 
-## Index of work.
-<sub>02 / PROJECTS</sub>
+<img src="./assets/projects.svg" width="100%" alt="Index of work."/>
 
-| No. | Project | Domain |
-|:---:|:---|:---|
-| 01 | [Nexus AI ↗](https://github.com/premraj-dev/Nexus-AI) | Intelligence |
-| 02 | [NutriCore AI ↗](https://github.com/premraj-dev/NutriCore_AI) | Nutrition |
-| 03 | VaxiCare | Healthcare |
-| 04 | [Crypto Prediction ↗](https://github.com/premraj-dev/crypto-price-prediction) | Forecasting |
-| 05 | [Personal Portfolio ↗](https://www.premrajumap.dev/) | Web Engineering |
+<table width="100%">
+  <tr>
+    <td width="8%"><sub>01</sub></td>
+    <td width="57%"><a href="https://github.com/premraj-dev/Nexus-AI">Nexus AI</a></td>
+    <td align="right"><sub>Intelligence</sub></td>
+    <td align="right"><a href="https://github.com/premraj-dev/Nexus-AI">↗</a></td>
+  </tr>
+  <tr>
+    <td><sub>02</sub></td>
+    <td><a href="https://github.com/premraj-dev/NutriCore_AI">NutriCore AI</a></td>
+    <td align="right"><sub>Nutrition</sub></td>
+    <td align="right"><a href="https://github.com/premraj-dev/NutriCore_AI">↗</a></td>
+  </tr>
+  <tr>
+    <td><sub>03</sub></td>
+    <td>VaxiCare</td>
+    <td align="right"><sub>Healthcare</sub></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><sub>04</sub></td>
+    <td><a href="https://github.com/premraj-dev/crypto-price-prediction">Crypto Prediction</a></td>
+    <td align="right"><sub>Forecasting</sub></td>
+    <td align="right"><a href="https://github.com/premraj-dev/crypto-price-prediction">↗</a></td>
+  </tr>
+  <tr>
+    <td><sub>05</sub></td>
+    <td><a href="https://www.premrajumap.dev/">Personal Portfolio</a></td>
+    <td align="right"><sub>Web Engineering</sub></td>
+    <td align="right"><a href="https://www.premrajumap.dev/">↗</a></td>
+  </tr>
+</table>
 
-[Explore all repositories ↗](https://github.com/premraj-dev?tab=repositories)
+<div align="right">
+  <a href="https://github.com/premraj-dev?tab=repositories">Explore all repositories ↗</a>
+</div>
 
----
+<br/>
 
-## Beyond the code.
-<sub>03 / EXPERIENCE</sub>
+<img src="./assets/experience.svg" width="100%" alt="Beyond the code."/>
 
 *From academic foundations to real-world engineering.*
 
@@ -51,7 +65,7 @@ Currently pursuing Artificial Intelligence & Machine Learning while developing p
 
 **Industrial Software & Automation Internship**
 
-`Work Order Automation` · `ERP Integration` · `Full-Stack Development`
+<sub>WORK ORDER AUTOMATION · ERP INTEGRATION · FULL-STACK DEVELOPMENT</sub>
 
 Transforming manual manufacturing workflows into integrated digital systems.
 
@@ -59,46 +73,113 @@ Transforming manual manufacturing workflows into integrated digital systems.
 
 **Machine Learning Internship**
 
-`Applied Machine Learning` · `Data Analysis` · `Predictive Modelling`
+<sub>APPLIED MACHINE LEARNING · DATA ANALYSIS · PREDICTIVE MODELLING</sub>
 
 ### ○ Vigyan Ashram
 
 **FabLab Internship**
 
-`Embedded Systems` · `Hardware` · `Prototyping`
+<sub>EMBEDDED SYSTEMS · HARDWARE · PROTOTYPING</sub>
 
----
+<br/>
 
-## The toolkit.
-<sub>04 / STACK</sub>
+<img src="./assets/stack.svg" width="100%" alt="The toolkit."/>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Python-222222?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/TypeScript-222222?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-222222?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/SQL-222222?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,flask,docker,git&theme=light&perline=8" alt="Technology stack"/>
+  <br/>
 
+  <img src="https://img.shields.io/badge/React-222222?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+  <img src="https://img.shields.io/badge/FastAPI-222222?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Docker-222222?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Git-222222?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </div>
 
-| Domain | Technologies |
-|:---|:---|
-| **INTELLIGENCE** | Scikit-learn · LangGraph · RAG · LLMs |
-| **DEVELOPMENT** | React · FastAPI · Flask · Streamlit |
-| **DATA** | PostgreSQL · Supabase · SQLite · Pandas · NumPy |
-| **ENGINEERING** | Docker · Git · REST APIs · Playwright |
-| **AUTOMATION** | ERP Integration · OCR · Browser Automation |
-| **EMBEDDED** | Raspberry Pi · OpenCV · Sensors |
+<br/>
 
----
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
 
-## The foundation.
-<sub>05 / EDUCATION</sub>
+**INTELLIGENCE**
+
+Scikit-learn · LangGraph · RAG · LLMs
+
+</td>
+    <td width="50%" valign="top">
+
+**DEVELOPMENT**
+
+React · FastAPI · Flask · Streamlit
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
+
+**DATA**
+
+PostgreSQL · Supabase · SQLite · Pandas · NumPy
+
+</td>
+    <td valign="top">
+
+**ENGINEERING**
+
+Docker · Git · REST APIs · Playwright
+
+</td>
+  </tr>
+  <tr>
+    <td valign="top">
+
+**AUTOMATION**
+
+ERP Integration · OCR · Browser Automation
+
+</td>
+    <td valign="top">
+
+**EMBEDDED**
+
+Raspberry Pi · OpenCV · Sensors
+
+</td>
+  </tr>
+</table>
+
+<br/>
+
+<img src="./assets/education.svg" width="100%" alt="The foundation."/>
+
+<table width="100%">
+  <tr>
+    <td width="75%">
 
 ### B.Sc. Artificial Intelligence & Machine Learning
 
-**MIT Arts, Commerce & Science College**
+MIT Arts, Commerce & Science College
 
-`2024 — 2027`　·　`CGPA: 9.54/10`
+<sub>2024 — 2027</sub>
 
-#### SELECTED MILESTONES
+</td>
+    <td align="center">
+
+# 9.54
+
+<sub>CGPA / 10</sub>
+
+</td>
+  </tr>
+</table>
+
+<br/>
+
+<sub>SELECTED MILESTONES</sub>
 
 | Achievement | Recognition |
 |:---|:---|
@@ -107,75 +188,73 @@ Transforming manual manufacturing workflows into integrated digital systems.
 | Smart India Hackathon | College-level Finalist |
 | Scitect Club | Technical Head |
 
----
+<br/>
 
-## Current direction.
-<sub>06 / FOCUS</sub>
+<img src="./assets/focus.svg" width="100%" alt="Current direction."/>
 
-| | |
-|:---|:---|
-| **BUILDING** | Intelligent software systems |
-| **EXPLORING** | Applied AI & Agentic Workflows |
-| **ENGINEERING** | Industrial Automation & Integration |
-| **LEARNING** | System Design & Cloud Infrastructure |
-| **LOCATION** | Pune, India |
-
-<div align="center">
-
-**01**　→　**02**　→　**03**　→　**04**
-
-Understand　·　Design　·　Build　·　Deploy
-
-<sub>THE ENGINEERING PROCESS</sub>
-
-</div>
-
----
-
-## Building in public.
-<sub>07 / ACTIVITY</sub>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=premraj-dev&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=111111" width="48%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=premraj-dev&hide_border=true&background=FFFFFF&ring=333333&fire=111111&currStreakLabel=111111" width="48%" alt="GitHub streak"/>
+<table width="100%">
+  <tr>
+    <td><sub>BUILDING</sub></td>
+    <td>Intelligent software systems</td>
+  </tr>
+  <tr>
+    <td><sub>EXPLORING</sub></td>
+    <td>Applied AI & Agentic Workflows</td>
+  </tr>
+  <tr>
+    <td><sub>ENGINEERING</sub></td>
+    <td>Industrial Automation & Integration</td>
+  </tr>
+  <tr>
+    <td><sub>LEARNING</sub></td>
+    <td>System Design & Cloud Infrastructure</td>
+  </tr>
+  <tr>
+    <td><sub>LOCATION</sub></td>
+    <td>Pune, India</td>
+  </tr>
+</table>
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=premraj-dev&bg_color=ffffff&color=333333&line=555555&point=111111&area=true&area_color=dddddd&hide_border=true" width="100%" alt="GitHub activity graph"/>
+<img src="./assets/process.svg" width="100%" alt="Understand, Design, Build, Deploy"/>
 
 <br/>
 
-[View GitHub activity ↗](https://github.com/premraj-dev)
-
-</div>
-
----
-
-## Open connections.
-<sub>08 / NETWORK</sub>
-
-| Platform | Connect |
-|:---|:---|
-| Portfolio | [premrajumap.dev ↗](https://www.premrajumap.dev/) |
-| GitHub | [@premraj-dev ↗](https://github.com/premraj-dev) |
-| LinkedIn | [Premraj Umap ↗](https://www.linkedin.com/in/premraj-umap-028035375) |
-
----
+<img src="./assets/activity.svg" width="100%" alt="Building in public."/>
 
 <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=premraj-dev&show_icons=true&hide_border=true&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=111111" width="48%" alt="GitHub statistics"/>
+  <img src="https://streak-stats.demolab.com?user=premraj-dev&hide_border=true&background=FFFFFF&ring=333333&fire=111111&currStreakLabel=111111" width="48%" alt="GitHub streak"/>
 
-### *Ideas into systems.*
+  <br/>
 
-<sub>S Y S T E M S　 I N T O　 I M P A C T</sub>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=premraj-dev&bg_color=ffffff&color=333333&line=555555&point=111111&area=true&area_color=dddddd&hide_border=true" width="100%" alt="GitHub activity"/>
+
+  <br/>
+
+  <a href="https://github.com/premraj-dev">View GitHub activity ↗</a>
+</div>
 
 <br/>
 
-### 𝑷𝒓𝒆𝒎𝒓𝒂𝒋 𝑼𝒎𝒂𝒑
+<img src="./assets/network.svg" width="100%" alt="Open connections."/>
 
-<sub>A L W A Y S　 E N G I N E E R I N G</sub>
+<table width="100%">
+  <tr>
+    <td>Portfolio</td>
+    <td align="right"><a href="https://www.premrajumap.dev/">premrajumap.dev ↗</a></td>
+  </tr>
+  <tr>
+    <td>GitHub</td>
+    <td align="right"><a href="https://github.com/premraj-dev">@premraj-dev ↗</a></td>
+  </tr>
+  <tr>
+    <td>LinkedIn</td>
+    <td align="right"><a href="https://www.linkedin.com/in/premraj-umap-028035375">Premraj Umap ↗</a></td>
+  </tr>
+</table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:555555&height=100&section=footer" width="100%" alt="Footer"/>
+<br/>
 
-</div>
+<img src="./assets/footer.svg" width="100%" alt="Ideas into systems. Systems into impact."/>
