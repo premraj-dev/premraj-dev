@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="75" viewBox="0 0 800 75">
+  <rect width="800" height="75" fill="#ffffff"/>
+  <text x="12" y="46" font-family="Georgia,serif" font-size="36" fill="#111111">Open connections.</text>
+  <text x="788" y="43" text-anchor="end" font-family="Arial,sans-serif" font-size="14" letter-spacing="2" fill="#777777">08 / NETWORK</text>
+  <path d="M12 65H788" stroke="#d5d5d5" stroke-width="1"/>
+</svg>
