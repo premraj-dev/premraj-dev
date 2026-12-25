@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800"
+     height="310"
+     viewBox="0 0 800 310">
+
+  <rect width="800" height="310" fill="#ffffff"/>
+
+  <g fill="none" stroke="#e5e5e5" stroke-width="1.3">
+    <path d="M45 150 C165 30 245 230 400 110 S640 30 755 150"/>
+    <path d="M45 156 C165 38 245 236 400 116 S640 38 755 156"/>
+    <path d="M45 162 C165 46 245 242 400 122 S640 46 755 162"/>
+    <path d="M45 168 C165 54 245 248 400 128 S640 54 755 168"/>
+    <path d="M45 174 C165 62 245 254 400 134 S640 62 755 174"/>
+    <path d="M45 180 C165 70 245 260 400 140 S640 70 755 180"/>
+    <path d="M45 186 C165 78 245 266 400 146 S640 78 755 186"/>
+    <path d="M45 192 C165 86 245 272 400 152 S640 86 755 192"/>
+    <path d="M45 198 C165 94 245 278 400 158 S640 94 755 198"/>
+  </g>
+
+  <text x="400" y="45"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="15"
+        letter-spacing="8"
+        fill="#555555">
+    PREMRAJ — DEV
+  </text>
+
+  <text x="400" y="164"
+        text-anchor="middle"
+        font-family="Georgia, Times New Roman, serif"
+        font-style="italic"
+        font-size="82"
+        letter-spacing="-3"
+        fill="#111111">
+    Premraj Umap
+  </text>
+
+  <text x="400" y="226"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="25"
+        letter-spacing="1.5"
+        fill="#333333">
+    From algorithms to operations.
+  </text>
+
+  <text x="400" y="275"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="14"
+        letter-spacing="2"
+        fill="#666666">
+    ARTIFICIAL INTELLIGENCE · SOFTWARE · AUTOMATION
+  </text>
+
+</svg>
